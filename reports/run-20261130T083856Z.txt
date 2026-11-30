@@ -1,0 +1,30 @@
+SINOSHOP Sandbox Verification Report
+=====================================
+run_id       : run-20261130T083856Z
+timestamp    : 2026-11-30T08:38:56Z (UTC)
+unit_id      : demo-oversized-unit-01
+submission   : SHA256 0087c3a53f1fb99e494d3f40438842e0b648196dbb8b5a7b841501bf97955ff7
+verdict      : FAIL (exit code 1)
+
+Checks:
+  [PASS] unit_id                  demo-oversized-unit-01
+  [PASS] unit_type                damper
+  [FAIL] mass_kg                  4200.0 kg exceeds station limit 3500 kg
+  [FAIL] cg:horizontal            offset (0.400, 0.000) m exceeds 0.25 m
+  [PASS] cg:vertical              0.100 m within 0.30 m
+  [PASS] mechanical:E             210000000000.0
+  [PASS] mechanical:nu            0.3
+  [PASS] mechanical:rho           7850
+  [PASS] hydro:Cd                 1.2
+  [PASS] hydro:Cl                 0.1
+  [PASS] hydro:natural_freq_hz    0.8
+  [PASS] resonance                0.800 Hz outside risk band
+  [PASS] submitter:team           demo-team-gamma
+  [FAIL] submitter:cla_agreed     CLA.md must be accepted (true)
+  [PASS] version                  v1.0
+
+Boundary note: this is a theoretical sea-state simulation verdict only.
+It does not replace class-society certification, national marine-engineering
+standards or ASME physical inspection, and gives no engineering warranty.
+Label for external citation: SINOSHOP Sandbox Simulation, for academic
+exercise only, not class certification.

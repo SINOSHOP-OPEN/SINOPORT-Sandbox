@@ -1,0 +1,11 @@
+{
+  "unit_id": "demo-micro-wec-01",
+  "unit_type": "energy_device",
+  "mass_kg": 2100,
+  "center_of_gravity": {"x": 0.10, "y": 0.0, "z": 0.20},
+  "mechanical": {"E": 7.0e10, "nu": 0.33, "rho": 2700},
+  "hydro": {"Cd": 1.1, "Cl": 0.2, "natural_freq_hz": 0.28},
+  "functional_params": {"power_wave_curve": "P vs wave height/period table attached in report"},
+  "submitter": {"team": "demo-team-beta", "cla_agreed": true},
+  "version": "v1.0"
+}

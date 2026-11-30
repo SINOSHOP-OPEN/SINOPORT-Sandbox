@@ -1,0 +1,11 @@
+{
+  "unit_id": "demo-oversized-unit-01",
+  "unit_type": "damper",
+  "mass_kg": 4200,
+  "center_of_gravity": {"x": 0.40, "y": 0.0, "z": 0.10},
+  "mechanical": {"E": 2.1e11, "nu": 0.30, "rho": 7850},
+  "hydro": {"Cd": 1.2, "Cl": 0.1, "natural_freq_hz": 0.80},
+  "functional_params": {},
+  "submitter": {"team": "demo-team-gamma", "cla_agreed": false},
+  "version": "v1.0"
+}

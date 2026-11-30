@@ -1,0 +1,30 @@
+SINOSHOP Sandbox Verification Report
+=====================================
+run_id       : run-20261130T083855Z
+timestamp    : 2026-11-30T08:38:55Z (UTC)
+unit_id      : demo-micro-wec-01
+submission   : SHA256 7628a4ab133ba7da5f6f2ee0d582300b009f4b851e41dcb28cc713faa3596019
+verdict      : WARNING (exit code 0)
+
+Checks:
+  [PASS] unit_id                  demo-micro-wec-01
+  [PASS] unit_type                energy_device
+  [PASS] mass_kg                  2100.0 kg within limit
+  [PASS] cg:horizontal            (0.100, 0.000) m within 0.25 m
+  [PASS] cg:vertical              0.200 m within 0.30 m
+  [PASS] mechanical:E             70000000000.0
+  [PASS] mechanical:nu            0.33
+  [PASS] mechanical:rho           2700
+  [PASS] hydro:Cd                 1.1
+  [PASS] hydro:Cl                 0.2
+  [PASS] hydro:natural_freq_hz    0.28
+  [WARNING] resonance                natural frequency 0.280 Hz inside risk band 0.12-0.45 Hz (VIV)
+  [PASS] submitter:team           demo-team-beta
+  [PASS] submitter:cla_agreed     accepted
+  [PASS] version                  v1.0
+
+Boundary note: this is a theoretical sea-state simulation verdict only.
+It does not replace class-society certification, national marine-engineering
+standards or ASME physical inspection, and gives no engineering warranty.
+Label for external citation: SINOSHOP Sandbox Simulation, for academic
+exercise only, not class certification.

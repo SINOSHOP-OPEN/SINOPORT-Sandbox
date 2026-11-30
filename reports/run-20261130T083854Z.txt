@@ -1,0 +1,30 @@
+SINOSHOP Sandbox Verification Report
+=====================================
+run_id       : run-20261130T083854Z
+timestamp    : 2026-11-30T08:38:54Z (UTC)
+unit_id      : demo-composite-float-01
+submission   : SHA256 fc7e589c0199b28e20f150360256156408b5d5be5a6244bc6b3d30cb0cbc9c4b
+verdict      : PASS (exit code 0)
+
+Checks:
+  [PASS] unit_id                  demo-composite-float-01
+  [PASS] unit_type                material
+  [PASS] mass_kg                  1200.0 kg within limit
+  [PASS] cg:horizontal            (0.050, -0.050) m within 0.25 m
+  [PASS] cg:vertical              0.100 m within 0.30 m
+  [PASS] mechanical:E             18000000000.0
+  [PASS] mechanical:nu            0.3
+  [PASS] mechanical:rho           1600
+  [PASS] hydro:Cd                 0.9
+  [PASS] hydro:Cl                 0.15
+  [PASS] hydro:natural_freq_hz    0.55
+  [PASS] resonance                0.550 Hz outside risk band
+  [PASS] submitter:team           demo-team-alpha
+  [PASS] submitter:cla_agreed     accepted
+  [PASS] version                  v1.0
+
+Boundary note: this is a theoretical sea-state simulation verdict only.
+It does not replace class-society certification, national marine-engineering
+standards or ASME physical inspection, and gives no engineering warranty.
+Label for external citation: SINOSHOP Sandbox Simulation, for academic
+exercise only, not class certification.

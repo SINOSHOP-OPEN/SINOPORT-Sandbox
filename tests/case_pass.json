@@ -1,0 +1,11 @@
+{
+  "unit_id": "demo-composite-float-01",
+  "unit_type": "material",
+  "mass_kg": 1200,
+  "center_of_gravity": {"x": 0.05, "y": -0.05, "z": 0.10},
+  "mechanical": {"E": 1.8e10, "nu": 0.30, "rho": 1600, "sigma_y": 2.4e8},
+  "hydro": {"Cd": 0.9, "Cl": 0.15, "natural_freq_hz": 0.55},
+  "functional_params": {"note": "deformation trend under State B, submitted for T-M01"},
+  "submitter": {"team": "demo-team-alpha", "cla_agreed": true},
+  "version": "v1.0"
+}
