@@ -42,3 +42,11 @@
 | 2026-11-30T08:38:55Z | run-20261130T083855Z | demo-micro-wec-01 | `7628a4ab133ba7da` | WARNING (exit=0) |
 
 | 2026-11-30T08:38:56Z | run-20261130T083856Z | demo-oversized-unit-01 | `0087c3a53f1fb99e` | FAIL (exit=1) |
+
+## 存证台账 · Attestation ledger（`verify/attest_submission.py` 自动追加，2026-11-30 起用）
+
+> 字段：时间 · 存证号 · 任务编号 · 提交方 · 交付物 SHA256（前16）· 件数 · 判定。安检不过即拒收，零写入；既有记录永不修改。
+
+| 2026-11-30T10:05:12Z | attest-20261130T100512Z | ARENA-BOARD | xiaogang-gate | `798e908f05d8f85d` | 1 | ATTESTED (exit=0) |
+
+| 2026-11-30T10:05:53Z | attest-20261130T100553Z | T-N01 | team-x-demo | `ee748c63a6eb74e6` | 1 | ATTESTED (exit=0) |
